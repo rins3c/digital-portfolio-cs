@@ -268,6 +268,42 @@
       line-height: 1.6;
     }
 
+    /* ── PROJECTS ── */
+    .project-desc {
+      font-size: 0.92rem;
+      color: var(--text);
+      margin-bottom: 1rem;
+      line-height: 1.7;
+    }
+    .entry-card .tags { margin-bottom: 1rem; }
+
+    /* ── MORE LABS ── */
+    .labs-heading {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 2.5rem 0 1rem;
+    }
+    .labs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .lab-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 1.2rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      transition: border-color 0.2s;
+    }
+    .lab-card:hover { border-color: rgba(0,229,160,0.3); }
+    .lab-name { font-size: 0.9rem; font-weight: 600; color: var(--text-bright); }
+    .lab-desc { font-size: 0.85rem; color: var(--text); line-height: 1.6; }
+
     /* ── CERTS GRID ── */
     .certs-grid {
       display: grid;
@@ -375,6 +411,7 @@
     <span class="nav-logo">EA</span>
     <ul class="nav-links">
       <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="#certifications">Certs</a></li>
@@ -386,16 +423,18 @@
     <p class="hero-eyebrow"></p>
     <h1>Eldrin David<br>Asuncion</h1>
     <p class="hero-desc">
-      Computer Engineering graduate pursuing a Post-Graduate Certificate in Cybersecurity at George Brown College.
-      Building specialized expertise in network security, threat detection, and incident response — driven by an
-      analytical mindset and hands-on lab experience.
+      ISC2-certified (CC) security analyst candidate who started on the build side. At Accenture I wrote and debugged
+      the PowerShell automation that kept operations running; now I break, monitor, and defend systems like it.
+      Hands-on with Active Directory attack and defense, threat investigation in Splunk, detection engineering with
+      Wazuh, Suricata and Sigma, and adversary emulation in MITRE Caldera. Cybersecurity post-grad at George Brown
+      Polytechnic, Computer Engineering background.
     </p>
     <div class="hero-contact">
       <span>Toronto, ON</span>
       <a href="tel:6475097186">(647) 509-7186</a>
       <a href="mailto:eldrindavid.asuncion@georgebrown.ca">eldrindavid.asuncion@georgebrown.ca</a>
       <a href="https://linkedin.com/in/eldrindavidasuncion/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://www.credly.com/users/eldrin-david-asuncion/edit/badges/credly" target="_blank" rel="noopener">Credly</a>
+      <a href="https://www.credly.com/users/eldrin-david-asuncion/badges" target="_blank" rel="noopener">Credly</a>
     </div>
     <a href="mailto:eldrindavid.asuncion@georgebrown.ca" class="btn-primary">Contact Me →</a>
   </div>
@@ -407,79 +446,356 @@
     <div class="skills-grid">
 
       <div class="skill-card">
-        <p class="skill-card-title">Security &amp; Networking</p>
+        <p class="skill-card-title">Detection &amp; Defense</p>
         <div class="tags">
-          <span class="tag">TCP/IP</span>
-          <span class="tag">Subnetting</span>
-          <span class="tag">VLANs</span>
-          <span class="tag">VPN</span>
-          <span class="tag">Firewalls</span>
-          <span class="tag">IDS/IPS</span>
-          <span class="tag">DNS/DHCP</span>
-          <span class="tag">HTTP/S</span>
-          <span class="tag">SSH</span>
+          <span class="tag">Splunk (SPL)</span>
+          <span class="tag">Sumo Logic</span>
+          <span class="tag">Wazuh</span>
+          <span class="tag">Suricata</span>
+          <span class="tag">Sigma</span>
+          <span class="tag">YARA</span>
+          <span class="tag">Thor Lite</span>
+          <span class="tag">Sysmon</span>
+          <span class="tag">Windows Event Logs</span>
+          <span class="tag">PingCastle</span>
+          <span class="tag">Purple Knight</span>
+          <span class="tag">Threat Hunting</span>
           <span class="tag">Incident Response</span>
         </div>
       </div>
 
       <div class="skill-card">
-        <p class="skill-card-title">Security Tools</p>
+        <p class="skill-card-title">Offensive Security</p>
         <div class="tags">
-          <span class="tag">Wireshark</span>
-          <span class="tag">SIEM (Sumo Logic)</span>
-          <span class="tag">Cisco Packet Tracer</span>
-          <span class="tag">Log Analysis</span>
-          <span class="tag">Traffic Analysis</span>
-          <span class="tag">Threat Detection</span>
+          <span class="tag">MITRE Caldera</span>
+          <span class="tag">Metasploit</span>
+          <span class="tag">Burp Suite</span>
+          <span class="tag">BloodHound</span>
+          <span class="tag">Impacket</span>
+          <span class="tag">NetExec</span>
+          <span class="tag">Kerbrute</span>
+          <span class="tag">Certipy</span>
+          <span class="tag">Responder</span>
+          <span class="tag">Evil-WinRM</span>
+          <span class="tag">John the Ripper</span>
+          <span class="tag">Hashcat</span>
+          <span class="tag">Hydra</span>
+          <span class="tag">wifite</span>
         </div>
       </div>
 
       <div class="skill-card">
-        <p class="skill-card-title">Systems &amp; Cloud</p>
+        <p class="skill-card-title">Networking &amp; Network Security</p>
         <div class="tags">
-          <span class="tag">Windows Server 2019</span>
+          <span class="tag">TCP/IP</span>
+          <span class="tag">Cisco ASA</span>
+          <span class="tag">IPsec VPN</span>
+          <span class="tag">OSPF</span>
+          <span class="tag">ACLs</span>
+          <span class="tag">VLANs</span>
+          <span class="tag">Subnetting</span>
+          <span class="tag">OPNsense</span>
+          <span class="tag">pfSense</span>
+          <span class="tag">WireGuard</span>
+          <span class="tag">Cloudflare Tunnel</span>
+          <span class="tag">Tailscale</span>
+          <span class="tag">Juniper Mist</span>
+          <span class="tag">Wireshark</span>
+          <span class="tag">Cisco CML</span>
+          <span class="tag">DNS/DHCP</span>
+          <span class="tag">SSH</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <p class="skill-card-title">Platforms &amp; Systems</p>
+        <div class="tags">
           <span class="tag">Active Directory</span>
+          <span class="tag">Group Policy</span>
+          <span class="tag">Windows Server 2019/2022</span>
+          <span class="tag">Proxmox VE</span>
           <span class="tag">VMware</span>
           <span class="tag">VirtualBox</span>
+          <span class="tag">Docker</span>
+          <span class="tag">LXC</span>
+          <span class="tag">Kali Linux</span>
+          <span class="tag">Ubuntu</span>
+          <span class="tag">RHEL</span>
+          <span class="tag">AWS Concepts</span>
           <span class="tag">Azure Fundamentals</span>
-          <span class="tag">Linux</span>
         </div>
       </div>
 
       <div class="skill-card">
-        <p class="skill-card-title">Programming &amp; Scripting</p>
+        <p class="skill-card-title">OSINT</p>
+        <div class="tags">
+          <span class="tag">Shodan</span>
+          <span class="tag">Censys</span>
+          <span class="tag">SpiderFoot</span>
+          <span class="tag">Maltego</span>
+          <span class="tag">Sherlock</span>
+          <span class="tag">crt.sh</span>
+          <span class="tag">WhatWeb</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <p class="skill-card-title">Frameworks &amp; Compliance</p>
+        <div class="tags">
+          <span class="tag">MITRE ATT&amp;CK</span>
+          <span class="tag">NIST SP 800-61</span>
+          <span class="tag">NIST SP 800-30</span>
+          <span class="tag">NIST SP 800-207</span>
+          <span class="tag">CIS Controls</span>
+          <span class="tag">OWASP Risk Rating</span>
+          <span class="tag">MITRE TARA</span>
+          <span class="tag">PIPEDA</span>
+          <span class="tag">GDPR</span>
+          <span class="tag">PCI DSS</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <p class="skill-card-title">Scripting &amp; Development</p>
         <div class="tags">
           <span class="tag">PowerShell</span>
           <span class="tag">Bash</span>
-          <span class="tag">C#</span>
           <span class="tag">Python</span>
           <span class="tag">SQL</span>
-          <span class="tag">Java</span>
-          <span class="tag">HTML/CSS</span>
           <span class="tag">Git/GitHub</span>
-        </div>
-      </div>
-
-      <div class="skill-card">
-        <p class="skill-card-title">Development Tools</p>
-        <div class="tags">
-          <span class="tag">Visual Studio</span>
-          <span class="tag">VS Code</span>
-          <span class="tag">REST API</span>
+          <span class="tag">C#</span>
           <span class="tag">.NET</span>
-          <span class="tag">Git</span>
+          <span class="tag">Java</span>
+          <span class="tag">REST APIs</span>
+          <span class="tag">HTML/CSS</span>
         </div>
       </div>
 
       <div class="skill-card">
-        <p class="skill-card-title">Soft Skills</p>
+        <p class="skill-card-title">Analysis &amp; Process</p>
         <div class="tags">
-          <span class="tag">Root Cause Analysis</span>
-          <span class="tag">Documentation</span>
           <span class="tag">Incident Triage</span>
-          <span class="tag">Team Collaboration</span>
-          <span class="tag">Prioritization</span>
+          <span class="tag">Root Cause Analysis</span>
+          <span class="tag">Risk Assessment</span>
+          <span class="tag">Vendor Evaluation</span>
+          <span class="tag">Technical Documentation</span>
+          <span class="tag">Stakeholder Communication</span>
         </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider"><hr></div>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="timeline">
+
+      <div class="entry-card">
+        <div class="entry-header">
+          <span class="entry-title">Active Directory Attack &amp; Defense Lab (Capstone)</span>
+          <span class="entry-date">Nov 2026 – Dec 2026 · In Progress</span>
+        </div>
+        <p class="entry-org">George Brown Polytechnic · Capstone · Team of 2</p>
+        <p class="project-desc">
+          Built a self-contained Active Directory domain seeded with the misconfigurations attackers look for, then
+          attacked it from Kali while a SIEM recorded what each attack left behind. Each technique is mapped to
+          MITRE ATT&amp;CK and paired with a detection rule and a hardening control, then re-attacked to measure the difference.
+        </p>
+        <div class="tags">
+          <span class="tag">Active Directory</span>
+          <span class="tag">Windows Server 2022</span>
+          <span class="tag">Kali Linux</span>
+          <span class="tag">Wazuh</span>
+          <span class="tag">Sysmon</span>
+          <span class="tag">BloodHound CE</span>
+          <span class="tag">PingCastle</span>
+          <span class="tag">Purple Knight</span>
+          <span class="tag">Impacket</span>
+          <span class="tag">NetExec</span>
+          <span class="tag">PowerShell</span>
+        </div>
+        <ul>
+          <li>Built a 4-VM lab (Windows Server 2022 DC, Windows 11, Kali, Wazuh) with every build step scripted in PowerShell and Bash so the whole lab can be rebuilt from scratch.</li>
+          <li>Set up domain telemetry (Sysmon, advanced auditing, Event ID 4688, script block logging, DCSync auditing) sent to Wazuh, and assessed the baseline with PingCastle, Purple Knight (73%, D+) and BloodHound CE.</li>
+          <li>Ran unauthenticated recon from Kali, enumerating all domain users over Kerberos, recovering an AS-REP hash, and finding an unplanted LDAP signing gap that allows NTLM relay.</li>
+        </ul>
+      </div>
+
+      <div class="entry-card">
+        <div class="entry-header">
+          <span class="entry-title">Splunk Threat Investigation (BOTSv3)</span>
+        </div>
+        <p class="entry-org">George Brown Polytechnic · Security Lab</p>
+        <p class="project-desc">
+          Investigated a multi-stage incident across AWS, Windows and Linux logs in Splunk and rebuilt it as a full incident timeline.
+        </p>
+        <div class="tags">
+          <span class="tag">Splunk (SPL)</span>
+          <span class="tag">AWS</span>
+          <span class="tag">Windows Logs</span>
+          <span class="tag">Linux Logs</span>
+          <span class="tag">Incident Response</span>
+        </div>
+        <ul>
+          <li>Wrote SPL searches across cloud and host data to trace attacker activity end to end.</li>
+          <li>Identified an exposed S3 bucket, Coinhive cryptomining, lateral movement through two compromised accounts, and a scanning tool.</li>
+        </ul>
+      </div>
+
+      <div class="entry-card">
+        <div class="entry-header">
+          <span class="entry-title">Adversary Emulation with MITRE Caldera</span>
+        </div>
+        <p class="entry-org">George Brown Polytechnic · Group Project</p>
+        <p class="project-desc">
+          Ran an emulated intrusion against Windows and Linux targets on an isolated Proxmox network and reported it like a real engagement.
+        </p>
+        <div class="tags">
+          <span class="tag">MITRE Caldera</span>
+          <span class="tag">MITRE ATT&amp;CK</span>
+          <span class="tag">Proxmox</span>
+          <span class="tag">Windows</span>
+          <span class="tag">Linux</span>
+        </div>
+        <ul>
+          <li>Deployed a Caldera server and Sandcat agents and executed ATT&amp;CK techniques covering discovery and persistence.</li>
+          <li>Documented findings in a Mandiant-style report with mitigations for each technique.</li>
+        </ul>
+      </div>
+
+      <div class="entry-card">
+        <div class="entry-header">
+          <span class="entry-title">SIEM &amp; IDS Engineering</span>
+        </div>
+        <p class="entry-org">George Brown Polytechnic · Security Lab</p>
+        <p class="project-desc">
+          Built a log pipeline and detection content from the sensor to the SIEM, then made the rules portable across platforms.
+        </p>
+        <div class="tags">
+          <span class="tag">Sumo Logic</span>
+          <span class="tag">Suricata</span>
+          <span class="tag">Sigma</span>
+          <span class="tag">Splunk</span>
+          <span class="tag">Elasticsearch</span>
+          <span class="tag">OpenSearch</span>
+        </div>
+        <ul>
+          <li>Shipped Ubuntu auth, Apache and Suricata logs to Sumo Logic, and wrote and debugged custom Suricata rules.</li>
+          <li>Converted Sigma detection rules for Splunk, Elasticsearch, OpenSearch and Sumo Logic.</li>
+        </ul>
+      </div>
+
+      <div class="entry-card">
+        <div class="entry-header">
+          <span class="entry-title">Zero Trust Architecture</span>
+        </div>
+        <p class="entry-org">George Brown Polytechnic · Group Project</p>
+        <p class="project-desc">
+          Designed a Zero Trust lab based on NIST SP 800-207, where every request is checked against policy and every zone is monitored.
+        </p>
+        <div class="tags">
+          <span class="tag">NIST SP 800-207</span>
+          <span class="tag">pfSense</span>
+          <span class="tag">VLANs</span>
+          <span class="tag">OPA</span>
+          <span class="tag">Nginx</span>
+          <span class="tag">Wazuh</span>
+        </div>
+        <ul>
+          <li>Segmented the network into VLANs with pfSense to contain lateral movement.</li>
+          <li>Enforced access policy with Open Policy Agent and Nginx, and monitored the environment with Wazuh SIEM.</li>
+        </ul>
+      </div>
+
+      <div class="entry-card">
+        <div class="entry-header">
+          <span class="entry-title">Enterprise Network Security (Cisco CML)</span>
+        </div>
+        <p class="entry-org">George Brown Polytechnic · Security Lab</p>
+        <p class="project-desc">
+          Built and secured a multi-site enterprise network in Cisco Modeling Labs.
+        </p>
+        <div class="tags">
+          <span class="tag">Cisco ASA</span>
+          <span class="tag">IPsec VPN</span>
+          <span class="tag">OSPF</span>
+          <span class="tag">ACLs</span>
+          <span class="tag">RADIUS/AAA</span>
+          <span class="tag">RHEL</span>
+          <span class="tag">Wireshark</span>
+        </div>
+        <ul>
+          <li>Connected sites with Cisco ASA IPsec site-to-site VPNs (ESP/AH), OSPF routing and ACLs.</li>
+          <li>Configured ASA NAT/PAT and security zones, RADIUS/AAA, and SSH key authentication on RHEL, verified in Wireshark.</li>
+        </ul>
+      </div>
+
+      <div class="entry-card">
+        <div class="entry-header">
+          <span class="entry-title">Proxmox Security Homelab</span>
+          <span class="entry-date">Ongoing</span>
+        </div>
+        <p class="entry-org">Personal Project</p>
+        <p class="project-desc">
+          Run and maintain a home security lab on Proxmox VE, built and operated like a small production network.
+        </p>
+        <div class="tags">
+          <span class="tag">Proxmox VE</span>
+          <span class="tag">OPNsense</span>
+          <span class="tag">WireGuard</span>
+          <span class="tag">Cloudflare Tunnel</span>
+          <span class="tag">Docker</span>
+          <span class="tag">LXC</span>
+          <span class="tag">Nextcloud</span>
+        </div>
+        <ul>
+          <li>Routed traffic through an OPNsense firewall with a Mullvad WireGuard VPN, both network-wide and split-tunnelled, and ran services in Docker and LXC.</li>
+          <li>Exposed services securely through Cloudflare Tunnel and hosted Nextcloud with backups.</li>
+          <li>Recovered from a power outage that left the firewall VM blocked, repaired EXT4 corruption with e2fsck, and migrated the whole lab to new hardware.</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <h3 class="labs-heading">More Labs</h3>
+    <div class="labs-grid">
+
+      <div class="lab-card">
+        <span class="lab-name">Penetration Testing</span>
+        <p class="lab-desc">Exploited vsftpd/ProFTPD on Metasploitable 2 with Metasploit, cracked hashes with John the Ripper and Hashcat, brute-forced DVWA with Burp Suite Intruder, and captured WPA handshakes with wifite.</p>
+      </div>
+
+      <div class="lab-card">
+        <span class="lab-name">OSINT Investigations</span>
+        <p class="lab-desc">Built an Ubuntu OSINT workstation and ran domain, certificate, username and geolocation investigations with SHA-256 evidence integrity, using Shodan, Censys, SpiderFoot and Maltego. Analyzed a BEC payroll-diversion email and led the social-media investigations in a group project.</p>
+      </div>
+
+      <div class="lab-card">
+        <span class="lab-name">Malware Detection with YARA</span>
+        <p class="lab-desc">Wrote YARA rules, including UTF-16LE wide strings, to detect Sysinternals binaries and validated them with Thor Lite.</p>
+      </div>
+
+      <div class="lab-card">
+        <span class="lab-name">Capital One Breach Analysis</span>
+        <p class="lab-desc">Mapped the SSRF → IMDSv1 → IAM → S3 attack chain to the MITRE ATT&amp;CK Cloud matrix and recommended controls.</p>
+      </div>
+
+      <div class="lab-card">
+        <span class="lab-name">Incident Response &amp; Risk Management</span>
+        <p class="lab-desc">Wrote a ransomware and extortion IR report using NIST SP 800-61, covering containment, a no-pay decision and breach notification under PIPEDA, GDPR and PCI DSS. Applied NIST SP 800-30, OWASP Risk Rating and MITRE TARA, and analyzed the Equifax breach against CIS Controls.</p>
+      </div>
+
+      <div class="lab-card">
+        <span class="lab-name">Wireless Security (Juniper Mist)</span>
+        <p class="lab-desc">Configured and compared WPA3-SAE and WPA2-PSK, and performed manual and automatic PSK rotation.</p>
+      </div>
+
+      <div class="lab-card">
+        <span class="lab-name">Security Vendor Evaluation</span>
+        <p class="lab-desc">Built a weighted, stakeholder-based scoring model in Excel to compare URL filtering and SWG vendors and justify a recommendation.</p>
       </div>
 
     </div>
@@ -489,7 +805,6 @@
 
   <!-- EXPERIENCE -->
   <section id="experience">
-    <p class="section-label"></p>
     <h2 class="section-title">Experience</h2>
     <div class="timeline">
 
@@ -500,26 +815,26 @@
         </div>
         <p class="entry-org">Accenture · Philippines</p>
         <ul>
-          <li>Automated repetitive tasks with PowerShell scripting, reducing manual effort by 80% and improving operational efficiency.</li>
-          <li>Identified and resolved bugs in automation scripts, maintaining system reliability and consistent workflow execution.</li>
-          <li>Collaborated with team members to test, document, and improve scripts and system workflows to ensure reliability and consistency.</li>
-          <li>Assisted in troubleshooting system and deployment issues, reducing downtime and improving system performance.</li>
-          <li>Applied scripting and automation best practices to improve efficiency and maintainability of internal tools.</li>
+          <li>Engineered PowerShell automation for recurring operational tasks, cutting manual effort by 80% and removing a frequent source of human error.</li>
+          <li>Diagnosed and fixed defects in automation scripts by tracing failures through logs and step-by-step debugging, keeping scheduled workflows reliable.</li>
+          <li>Triaged system and deployment failures, isolated root causes, and drove fixes that reduced downtime for internal users.</li>
+          <li>Tested and documented every script change, giving the team a repeatable review and handoff process.</li>
+          <li>Standardized scripting conventions across internal tools, making them easier to maintain, review, and audit.</li>
         </ul>
       </div>
 
       <div class="entry-card">
         <div class="entry-header">
           <span class="entry-title">Customer Service Representative</span>
-          <span class="entry-date">Jul 2024 – Mar 2024</span>
+          <span class="entry-date">Jul 2023 – Mar 2024</span>
         </div>
         <p class="entry-org">ePerformax Contact Centers and BPO · Philippines</p>
         <ul>
-          <li>Managed 60+ daily cases with strong incident triaging, prioritization, and record-keeping — skills directly applicable to SOC analyst roles.</li>
-          <li>Investigated operational issues through systematic root cause analysis and cross-team escalation processes.</li>
-          <li>Handled sensitive customer data in strict compliance with company policies, ensuring confidentiality and regulatory adherence.</li>
-          <li>Translated complex technical and operational issues into clear, accessible communications for stakeholders.</li>
-          <li>Used internal systems and CRM tools efficiently to track, update, and resolve customer issues in real time.</li>
+          <li>Triaged and resolved 60+ cases daily, ranking each by urgency and impact and keeping complete case records from intake to closure.</li>
+          <li>Investigated recurring issues through structured root cause analysis and escalated to specialist teams with documented evidence.</li>
+          <li>Protected sensitive customer data by enforcing verification and data-handling policies on every interaction.</li>
+          <li>Translated technical and operational problems into clear updates for customers and internal stakeholders.</li>
+          <li>Kept case status current in CRM systems in real time, so handoffs between shifts lost no context.</li>
         </ul>
       </div>
 
@@ -530,10 +845,9 @@
         </div>
         <p class="entry-org">ClutchPoint Inc.</p>
         <ul>
-          <li>Managed digital assets for public platforms with a focus on data integrity and secure content handling procedures.</li>
-          <li>Adhered to strict editorial guidelines and workflows, building discipline in following policies and quality standards.</li>
-          <li>Operated in high-velocity, deadline-driven environments, developing precision and attention to detail.</li>
-          <li>Collaborated with team members to meet deadlines, strengthening communication skills.</li>
+          <li>Managed digital assets for public platforms, following controlled handling procedures to protect content integrity.</li>
+          <li>Delivered work against strict editorial guidelines and approval workflows under daily deadlines.</li>
+          <li>Coordinated with editors and writers to ship time-sensitive content on schedule.</li>
         </ul>
       </div>
 
@@ -553,7 +867,7 @@
           <span class="entry-title">Post-Graduate Certificate — Cybersecurity</span>
           <span class="entry-date">Jan 2026 – Dec 2026 (Expected)</span>
         </div>
-        <p class="entry-org">George Brown College · Toronto, ON</p>
+        <p class="entry-org">George Brown Polytechnic · Toronto, ON</p>
         <ul>
           <li>Configured network segmentation with firewall rules in lab environments to simulate secure network architectures.</li>
           <li>Used Wireshark to analyze network traffic and scan for vulnerabilities.</li>
@@ -590,46 +904,6 @@
         <span class="cert-status done">Obtained · July 2026</span>
       </div>
 
-      <div class="cert-card">
-        <span class="cert-name">Cisco CCNA</span>
-        <span class="cert-status wip">In Progress · Expected 2026</span>
-      </div>
-
-      <div class="cert-card">
-        <span class="cert-name">CompTIA Security+</span>
-        <span class="cert-status wip">In Progress · Expected 2026</span>
-      </div>
-      <!--
-      <div class="cert-card">
-        <span class="cert-name">CompTIA Network+</span>
-        <span class="cert-status wip">In Progress · Expected 2026</span>
-      </div>
-    -->
-      <div class="cert-card">
-        <span class="cert-name">Splunk Core Certified Power User</span>
-        <span class="cert-status wip">In Progress · Expected 2026</span>
-      </div>
-
-      <div class="cert-card">
-        <span class="cert-name">EC-Council CEH</span>
-        <span class="cert-status wip">In Progress · Expected 2026</span>
-      </div>
-      <!--
-      <div class="cert-card">
-        <span class="cert-name">ISC2 CISSP</span>
-        <span class="cert-status wip">In Progress · Expected 2026</span>
-      </div>
-    -->
-      <div class="cert-card">
-        <span class="cert-name">Offensive Security OSCP</span>
-        <span class="cert-status wip">In Progress · Expected 2026</span>
-      </div>
-      <!--
-      <div class="cert-card">
-        <span class="cert-name">CompTIA CySA+</span>
-        <span class="cert-status wip">In Progress · Expected 2026</span>
-      </div>
-    -->
     </div>
   </section>
 
