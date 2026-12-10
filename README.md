@@ -1,19 +1,17 @@
 # Eldrin David Asuncion — Cybersecurity Portfolio
 
-A dark, terminal-inspired personal portfolio website focused on cybersecurity roles.
+A dark, terminal-inspired personal portfolio website focused on cybersecurity roles,
+hosted on GitHub Pages.
 
 ## Folder Structure
 
 ```
-portfolio/
-├── index.html          ← Main page (open this in a browser)
+digital-portfolio/
+├── index.html          ← The whole site: all content and all styles (inline <style>)
+├── Resume.pdf          ← Linked from the Download Resume button
 ├── README.md           ← This file
-├── css/
-│   └── styles.css      ← All styling, CSS variables, animations
-├── js/
-│   ├── data.js         ← All content (edit this to update info)
-│   └── main.js         ← Scroll reveal, hex grid, typing effect
-└── assets/             ← Place images, icons, or a favicon here
+└── assets/
+    └── headshot.jpg    ← Hero photo (optional; hidden if missing)
 ```
 
 ## How to Use
@@ -22,41 +20,29 @@ portfolio/
 Just double-click `index.html` — no server, no install needed.
 
 ### Update Your Content
-All text content lives in `js/data.js`. Edit that file to change your
-bio, skills, experience, education, or certifications.
+All content lives in `index.html`: hero, skills, projects, labs, experience,
+education and certifications are written directly in the HTML. Edit the
+matching section there to update it.
 
-### Add a Profile Photo
-1. Drop your photo into the `assets/` folder (e.g. `assets/photo.jpg`).
-2. In `index.html`, add inside the `#hero` section:
-   ```html
-   <img src="assets/photo.jpg" alt="Eldrin David Asuncion" class="hero-photo" />
-   ```
-3. Style it in `css/styles.css` as needed.
+### Profile Photo
+Save a square photo as `assets/headshot.jpg`. It shows as a circle above the
+name in the hero, and is hidden automatically if the file is missing.
 
-### Add a Favicon
-Place a `favicon.ico` or `favicon.png` in the `assets/` folder,
-then add to the `<head>` of `index.html`:
-```html
-<link rel="icon" href="assets/favicon.png" type="image/png" />
-```
+### Update the Resume
+Replace `Resume.pdf` in the repo root, keeping the same file name.
 
-## Deploy for Free
+## Deploy
 
-| Platform   | Steps |
-|------------|-------|
-| **GitHub Pages** | Push the folder to a repo → Settings → Pages → Deploy from `main` |
-| **Netlify**      | Drag the entire `portfolio/` folder onto netlify.com/drop |
-| **Vercel**       | `vercel deploy` from inside the folder |
+GitHub Pages: Settings → Pages → Deploy from `main` (root).
 
 ## Customize the Theme
 
-All colours are CSS variables at the top of `css/styles.css`:
+All colours are CSS variables at the top of the `<style>` block in `index.html`:
 
 ```css
 :root {
-  --accent:  #00d4ff;   /* primary cyan */
-  --accent2: #00ff9d;   /* green highlights */
-  --accent3: #ff4b6e;   /* red alerts */
-  --bg:      #050a0f;   /* darkest background */
+  --accent:  #00e5a0;   /* primary green */
+  --accent2: #0077ff;   /* blue card borders */
+  --bg:      #0a0d0f;   /* darkest background */
 }
 ```

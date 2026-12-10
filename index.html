@@ -87,6 +87,16 @@
       margin: 0 auto;
     }
 
+    .hero-photo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--accent);
+      margin-bottom: 1.6rem;
+      display: block;
+    }
+
     .hero-eyebrow {
       font-family: var(--font-mono);
       font-size: 0.72rem;
@@ -303,6 +313,13 @@
     .lab-card:hover { border-color: rgba(0,229,160,0.3); }
     .lab-name { font-size: 0.9rem; font-weight: 600; color: var(--text-bright); }
     .lab-desc { font-size: 0.85rem; color: var(--text); line-height: 1.6; }
+    .lab-type {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      opacity: 0.9;
+    }
 
     /* ── CERTS GRID ── */
     .certs-grid {
@@ -401,6 +418,13 @@
       .nav-links { gap: 1.2rem; }
       section { padding: 4rem 1.2rem; }
       .hero { padding: 6rem 1.2rem 3rem; }
+      .hero-photo { width: 110px; height: 110px; }
+      .entry-card { padding: 1.3rem 1.2rem; }
+    }
+    @media (max-width: 480px) {
+      .nav-logo { margin-right: 1rem; flex-shrink: 0; }
+      .nav-links { gap: 0.9rem; overflow-x: auto; scrollbar-width: none; }
+      .nav-links a { font-size: 0.62rem; letter-spacing: 0.05em; white-space: nowrap; }
     }
   </style>
 </head>
@@ -420,6 +444,7 @@
 
   <!-- HERO -->
   <div class="hero">
+    <img src="assets/headshot.jpg" alt="Eldrin David Asuncion" class="hero-photo" onerror="this.style.display='none'" />
     <p class="hero-eyebrow"></p>
     <h1>Eldrin David<br>Asuncion</h1>
     <p class="hero-desc">
@@ -432,11 +457,11 @@
     <div class="hero-contact">
       <span>Toronto, ON</span>
       <a href="tel:6475097186">(647) 509-7186</a>
-      <a href="mailto:eldrindavid.asuncion@georgebrown.ca">eldrindavid.asuncion@georgebrown.ca</a>
+      <a href="mailto:eldrindavid@gmail.com">eldrindavid@gmail.com</a>
       <a href="https://linkedin.com/in/eldrindavidasuncion/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://www.credly.com/users/eldrin-david-asuncion/badges" target="_blank" rel="noopener">Credly</a>
     </div>
-    <a href="mailto:eldrindavid.asuncion@georgebrown.ca" class="btn-primary">Contact Me →</a>
+    <a href="mailto:eldrindavid@gmail.com" class="btn-primary">Contact Me →</a>
   </div>
 
   <!-- SKILLS -->
@@ -628,7 +653,7 @@
         <div class="entry-header">
           <span class="entry-title">Splunk Threat Investigation (BOTSv3)</span>
         </div>
-        <p class="entry-org">George Brown Polytechnic · Security Lab</p>
+        <p class="entry-org">George Brown Polytechnic · Security Lab · Individual</p>
         <p class="project-desc">
           Investigated a multi-stage incident across AWS, Windows and Linux logs in Splunk and rebuilt it as a full incident timeline.
         </p>
@@ -670,7 +695,7 @@
         <div class="entry-header">
           <span class="entry-title">SIEM &amp; IDS Engineering</span>
         </div>
-        <p class="entry-org">George Brown Polytechnic · Security Lab</p>
+        <p class="entry-org">George Brown Polytechnic · Security Lab · Individual</p>
         <p class="project-desc">
           Built a log pipeline and detection content from the sensor to the SIEM, then made the rules portable across platforms.
         </p>
@@ -692,7 +717,7 @@
         <div class="entry-header">
           <span class="entry-title">Zero Trust Architecture</span>
         </div>
-        <p class="entry-org">George Brown Polytechnic · Group Project</p>
+        <p class="entry-org">George Brown Polytechnic · Design + Build · Group</p>
         <p class="project-desc">
           Designed a Zero Trust lab based on NIST SP 800-207, where every request is checked against policy and every zone is monitored.
         </p>
@@ -712,9 +737,31 @@
 
       <div class="entry-card">
         <div class="entry-header">
+          <span class="entry-title">Secure Enterprise WLAN Design</span>
+        </div>
+        <p class="entry-org">George Brown Polytechnic · Design Project · Group</p>
+        <p class="project-desc">
+          Recommended a secure wireless LAN design for a wealth management firm, choosing Arista Cognitive Wi-Fi over the usual vendors.
+        </p>
+        <div class="tags">
+          <span class="tag">Arista Cognitive Wi-Fi</span>
+          <span class="tag">WPA3-Enterprise</span>
+          <span class="tag">802.1X</span>
+          <span class="tag">RADIUS</span>
+          <span class="tag">VLAN Segmentation</span>
+          <span class="tag">WIPS</span>
+        </div>
+        <ul>
+          <li>Designed SSID, VLAN and authentication layout to separate staff, guest and IoT traffic.</li>
+          <li>Justified the vendor choice with a comparison against Cisco and Juniper Mist.</li>
+        </ul>
+      </div>
+
+      <div class="entry-card">
+        <div class="entry-header">
           <span class="entry-title">Enterprise Network Security (Cisco CML)</span>
         </div>
-        <p class="entry-org">George Brown Polytechnic · Security Lab</p>
+        <p class="entry-org">George Brown Polytechnic · Security Lab · Individual</p>
         <p class="project-desc">
           Built and secured a multi-site enterprise network in Cisco Modeling Labs.
         </p>
@@ -770,6 +817,7 @@
 
       <div class="lab-card">
         <span class="lab-name">OSINT Investigations</span>
+        <span class="lab-type">Individual + Group</span>
         <p class="lab-desc">Built an Ubuntu OSINT workstation and ran domain, certificate, username and geolocation investigations with SHA-256 evidence integrity, using Shodan, Censys, SpiderFoot and Maltego. Analyzed a BEC payroll-diversion email and led the social-media investigations in a group project.</p>
       </div>
 
@@ -810,6 +858,18 @@
 
       <div class="entry-card">
         <div class="entry-header">
+          <span class="entry-title">Environmental Services Supervisor (Part-time)</span>
+          <span class="entry-date">Mar 2026 – Present</span>
+        </div>
+        <p class="entry-org">Verve Senior Living · Toronto, ON</p>
+        <ul>
+          <li>Supervise a team of 8, assigning daily work and checking that it meets residence standards.</li>
+          <li>Enforce health, safety and sanitation procedures in a retirement residence while completing full-time studies.</li>
+        </ul>
+      </div>
+
+      <div class="entry-card">
+        <div class="entry-header">
           <span class="entry-title">Associate Software Engineer</span>
           <span class="entry-date">Apr 2025 – Dec 2025</span>
         </div>
@@ -826,7 +886,7 @@
       <div class="entry-card">
         <div class="entry-header">
           <span class="entry-title">Customer Service Representative</span>
-          <span class="entry-date">Jul 2023 – Mar 2024</span>
+          <span class="entry-date">Jul 2024 – Mar 2025</span>
         </div>
         <p class="entry-org">ePerformax Contact Centers and BPO · Philippines</p>
         <ul>
@@ -864,14 +924,17 @@
 
       <div class="entry-card">
         <div class="entry-header">
-          <span class="entry-title">Post-Graduate Certificate — Cybersecurity</span>
+          <span class="entry-title">Cyber Security (T433) — Ontario College Graduate Certificate</span>
           <span class="entry-date">Jan 2026 – Dec 2026 (Expected)</span>
         </div>
         <p class="entry-org">George Brown Polytechnic · Toronto, ON</p>
         <ul>
-          <li>Configured network segmentation with firewall rules in lab environments to simulate secure network architectures.</li>
-          <li>Used Wireshark to analyze network traffic and scan for vulnerabilities.</li>
-          <li>Documented network configurations and security findings from hands-on lab exercises.</li>
+          <li>Advanced SOC: built a Wazuh SIEM and log pipelines from Suricata and Sysmon, wrote and converted Sigma rules, and ran OSINT investigations.</li>
+          <li>Advanced Ethical Hacking: performed reconnaissance, exploitation and reporting with Metasploit, Burp Suite, John the Ripper and Hashcat.</li>
+          <li>Threat investigation: investigated the Splunk BOTSv3 dataset across AWS, Windows and Linux logs and rebuilt the incident timeline.</li>
+          <li>IoT and Wireless Network Security: designed a secure enterprise WLAN and configured WPA3-SAE on Juniper Mist.</li>
+          <li>IT Risk Management: applied NIST SP 800-30, NIST SP 800-61, OWASP Risk Rating and MITRE TARA; wrote a ransomware IR report covering PIPEDA, GDPR and PCI DSS.</li>
+          <li>Network security: secured a multi-site Cisco CML network with ASA IPsec VPNs, OSPF, ACLs and RADIUS/AAA.</li>
         </ul>
       </div>
 
@@ -902,6 +965,26 @@
       <div class="cert-card obtained">
         <span class="cert-name">ISC2 Certified in Cybersecurity (CC)</span>
         <span class="cert-status done">Obtained · July 2026</span>
+      </div>
+
+      <div class="cert-card">
+        <span class="cert-name">Splunk Certification</span>
+        <span class="cert-status wip">In Progress</span>
+      </div>
+
+      <div class="cert-card">
+        <span class="cert-name">CompTIA Security+</span>
+        <span class="cert-status wip">In Progress</span>
+      </div>
+
+      <div class="cert-card">
+        <span class="cert-name">CompTIA Network+</span>
+        <span class="cert-status wip">In Progress</span>
+      </div>
+
+      <div class="cert-card">
+        <span class="cert-name">Cisco CCNA</span>
+        <span class="cert-status wip">In Progress</span>
       </div>
 
     </div>
